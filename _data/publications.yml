@@ -41,6 +41,7 @@ papers:
       arxiv: "https://arxiv.org/abs/2512.16243"
       pdf: "https://arxiv.org/pdf/2512.16243"
     thumb: /assets/img/papers/semi-mvcc-tip26.jpg
+    group_pick: true
     topic: crowd
 
   - id: mvot-tracking-ijcv26
