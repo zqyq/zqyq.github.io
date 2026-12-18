@@ -21,8 +21,7 @@ description: >-
   Qi Zhang (张琦) is an Associate Professor (tenured) at the Visual Computing
   Research Center, College of Computer Science and Software Engineering,
   Shenzhen University, and the Principal Investigator of iMUSE Lab. His research
-  covers multi-view crowd analysis and simulation, 3D reconstruction and
-  generation, and large-scene point cloud analysis.
+  covers crowd analysis and simulation, 3D reconstruction and generation, and robust 3D scene understanding.
 updated: 2026-12-18
 
 nav:
@@ -42,8 +41,7 @@ nav:
 interests:
   - Crowd Analysis and Simulation
   - 3D Reconstruction and Generation
-  - Autonomous Driving
-  - Large-scene Point Cloud Analysis
+  - Robust 3D Scene Understanding
 
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
