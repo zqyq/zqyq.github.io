@@ -127,7 +127,7 @@ papers:
     venue: ICLR
     venue_full: "International Conference on Learning Representations"
     kind: conference
-    status: accepted
+    status: published
     authors: ["Bingxue Zhao", "Qi Zhang", "Hui Huang"]
     corr: ["Qi Zhang"]
     citations: 5
