@@ -28,6 +28,21 @@
 # ccf 字段暂空 —— CCF 等级需核实后才写入页面。
 
 papers:
+  - id: semi-mvcc-tip26
+    title: "Semi-Supervised Multi-View Crowd Counting by Ranking Multi-View Fusion Models"
+    year: 2026
+    venue: TIP
+    venue_full: "IEEE Transactions on Image Processing"
+    kind: journal
+    status: accepted
+    authors: ["Qi Zhang", "Yunfei Gong", "Zhidan Xie", "Zhizi Wang", "Antoni B. Chan", "Hui Huang"]
+    citations: 2
+    links:
+      arxiv: "https://arxiv.org/abs/2512.16243"
+      pdf: "https://arxiv.org/pdf/2512.16243"
+    thumb: /assets/img/papers/semi-mvcc-tip26.jpg
+    topic: crowd
+
   - id: mvot-tracking-ijcv26
     title: "Multi-View Optimal Transport for Multi-View Crowd Localization and Tracking"
     year: 2026
@@ -63,7 +78,7 @@ papers:
     status: published
     pages: "13626-13635"
     authors: ["Qi Zhang", "Jixuan Chen", "Kaiyi Zhang", "Xinquan Yu", "Antoni B. Chan", "Hui Huang"]
-    citations: 0
+    citations: 2
     links:
       arxiv: "https://arxiv.org/abs/2604.19318"
       landing: "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Multi-view_Crowd_Tracking_Transformer_with_View-Ground_Interactions_Under_Large_Real-World_CVPR_2026_paper.html"
@@ -114,7 +129,7 @@ papers:
     status: accepted
     authors: ["Bingxue Zhao", "Qi Zhang", "Hui Huang"]
     corr: ["Qi Zhang"]
-    citations: 0
+    citations: 5
     links:
       landing: "https://iclr.cc/virtual/2026/poster/10011733"
       arxiv: "https://arxiv.org/abs/2603.23874"
@@ -138,7 +153,7 @@ papers:
     pages: "10202-10206"
     authors: ["Yuhong Feng", "Hongtao Chen", "Qi Zhang", "Jie Chen", "Zhaoxi He", "Mingzhe Liu", "Jianghai Liao"]
     corr: ["Qi Zhang"]
-    citations: 0
+    citations: 1
     links:
       arxiv: "https://arxiv.org/abs/2509.17079"
     thumb: /assets/img/papers/rgbt-dualmod-icassp26.jpg
@@ -169,7 +184,7 @@ papers:
     kind: preprint
     status: preprint
     authors: ["Qi Zhang", "Xinquan Yu", "Kaiyi Zhang", "Hui Huang"]
-    citations: 0
+    citations: 1
     links:
       arxiv: "https://arxiv.org/abs/2607.24431"
       pdf: "https://arxiv.org/pdf/2607.24431"
@@ -185,7 +200,7 @@ papers:
     kind: preprint
     status: preprint
     authors: ["Qi Zhang", "Tao Yu", "Jiechao He", "Antoni B. Chan", "Hui Huang"]
-    citations: 0
+    citations: 1
     links:
       arxiv: "https://arxiv.org/abs/2607.24302"
       pdf: "https://arxiv.org/pdf/2607.24302"
@@ -209,12 +224,12 @@ papers:
     thumb: /assets/img/papers/urban-buildings-arxiv26.jpg
     topic: 3d
 
-  - id: tp-mvcc-chinamm26
+  - id: tp-mvcc-apsipa26
     title: "TP-MVCC: Tri-plane Multi-view Fusion Model for Silkie Chicken Counting"
     year: 2026
-    venue: ChinaMM
-    venue_full: "Chinese Conference on Multimedia and Expo"
-    kind: conference
+    venue: APSIPA TSIT
+    venue_full: "APSIPA Transactions on Signal and Information Processing"
+    kind: journal
     status: accepted
     authors: ["Sirui Chen", "Yuhong Feng", "Yifeng Wang", "Jianghai Liao", "Qi Zhang"]
     corr: ["Qi Zhang"]
@@ -222,7 +237,7 @@ papers:
     note: "Undergraduate final-year project"
     links:
       arxiv: "https://arxiv.org/abs/2509.24329"
-    thumb: /assets/img/papers/tp-mvcc-chinamm26.jpg
+    thumb: /assets/img/papers/tp-mvcc-apsipa26.jpg
     anchor: true
     group_pick: true
     topic: beyond
@@ -244,22 +259,6 @@ papers:
       code: "https://github.com/ZSTU-CV-Lab/S2ICount"
     thumb: /assets/img/papers/listen-count-ijcai26.jpg
     topic: beyond
-
-  - id: semi-mvcc-arxiv25
-    title: "Semi-Supervised Multi-View Crowd Counting by Ranking Multi-View Fusion Models"
-    year: 2025
-    venue: arXiv
-    venue_full: "arXiv preprint 2512.16243"
-    kind: preprint
-    status: preprint
-    authors: ["Qi Zhang", "Yunfei Gong", "Zhidan Xie", "Zhizi Wang", "Antoni B. Chan", "Hui Huang"]
-    citations: 2
-    note: "under review"
-    links:
-      arxiv: "https://arxiv.org/abs/2512.16243"
-      pdf: "https://arxiv.org/pdf/2512.16243"
-    thumb: /assets/img/papers/semi-mvcc-arxiv25.jpg
-    topic: crowd
 
   - id: active-view-arxiv25
     title: "Active View Selection for Scene-level Multi-view Crowd Counting and Localization with Limited Labeling Budget"
@@ -354,7 +353,7 @@ papers:
     status: published
     authors: ["Qi Zhang", "Kaiyi Zhang", "Antoni B. Chan", "Hui Huang"]
     corr: ["Hui Huang"]
-    citations: 16
+    citations: 17
     links:
       arxiv: "https://arxiv.org/abs/2409.01726"
       pdf: "https://arxiv.org/pdf/2409.01726"
@@ -380,7 +379,7 @@ papers:
     pages: "7242-7250"
     authors: ["Qi Zhang", "Yunfei Gong", "Daijie Chen", "Antoni B. Chan", "Hui Huang"]
     corr: ["Hui Huang"]
-    citations: 12
+    citations: 14
     links:
       arxiv: "https://arxiv.org/abs/2405.19943"
       pdf: "https://arxiv.org/pdf/2405.19943"
@@ -399,7 +398,7 @@ papers:
     status: published
     authors: ["Guoqing Yang", "Fuyou Xue", "Qi Zhang", "Ke Xie", "Chi-Wing Fu", "Hui Huang"]
     corr: ["Hui Huang"]
-    citations: 82
+    citations: 88
     links:
       project: "https://vcc.tech/UrbanBIS"
     thumb: /assets/img/papers/urbanbis-siggraph23.jpg
@@ -421,7 +420,7 @@ papers:
     issue: "12"
     pages: "10653-10667"
     authors: ["Qi Zhang", "Antoni B. Chan"]
-    citations: 10
+    citations: 11
     links:
       doi: "https://ieeexplore.ieee.org/document/9775149"
       project: "http://visal.cs.cityu.edu.hk/research/umvcc/"
@@ -458,7 +457,7 @@ papers:
     kind: conference
     status: published
     authors: ["Qi Zhang", "Antoni B. Chan"]
-    citations: 23
+    citations: 24
     links:
       project: "http://visal.cs.cityu.edu.hk/research/cfmvcc/"
     thumb: /assets/img/papers/cfmvcc-eccv22.jpg
@@ -475,7 +474,7 @@ papers:
     issue: "8"
     pages: "1938-1960"
     authors: ["Qi Zhang", "Antoni B. Chan"]
-    citations: 34
+    citations: 35
     links:
       doi: "https://link.springer.com/article/10.1007/s11263-022-01626-4"
       project: "http://visal.cs.cityu.edu.hk/research/cvpr2019wacc/"
@@ -531,7 +530,7 @@ papers:
     issue: "07"
     pages: "12837-12844"
     authors: ["Qi Zhang", "Antoni B. Chan"]
-    citations: 52
+    citations: 54
     links:
       pdf: "http://visal.cs.cityu.edu.hk/static/pubs/conf/aaai20-3dmvcc.pdf"
       project: "http://visal.cs.cityu.edu.hk/research/aaai20-3d-counting/"
@@ -546,7 +545,7 @@ papers:
     kind: conference
     status: published
     authors: ["Qi Zhang", "Antoni B. Chan"]
-    citations: 203
+    citations: 205
     links:
       pdf: "http://visal.cs.cityu.edu.hk/static/pubs/conf/cvpr19-wacc.pdf"
       project: "http://visal.cs.cityu.edu.hk/research/cvpr2019wacc/"
