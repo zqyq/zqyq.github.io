@@ -61,6 +61,7 @@ papers:
       doi: "https://link.springer.com/article/10.1007/s11263-026-03093-7"
       pdf: "https://link.springer.com/content/pdf/10.1007/s11263-026-03093-7.pdf"
       code: "https://github.com/zqyq/MVOT-Track"
+      project: "https://vcc.tech/research/2026/MVOT"
     thumb: /assets/img/papers/mvot-tracking-ijcv26.jpg
     group_pick: true
     anchor: true
@@ -85,6 +86,7 @@ papers:
       landing: "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Multi-view_Crowd_Tracking_Transformer_with_View-Ground_Interactions_Under_Large_Real-World_CVPR_2026_paper.html"
       pdf: "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Multi-view_Crowd_Tracking_Transformer_with_View-Ground_Interactions_Under_Large_Real-World_CVPR_2026_paper.pdf"
       code: "https://github.com/zqyq/MVTrackTrans"
+      project: "https://vcc.tech/research/2026/MVTracking"
     thumb: /assets/img/papers/mvtracktrans-cvpr26.jpg
     selected: true
     group_pick: true
@@ -112,6 +114,7 @@ papers:
       doi: "https://doi.org/10.1007/s11263-026-02778-3"
       arxiv: "https://arxiv.org/abs/2603.23956"
       code: "https://github.com/zqyq/SynMVCrowd"
+      project: "https://vcc.tech/research/2026/SynMVCrowd"
     thumb: /assets/img/papers/synmvcrowd-ijcv26.jpg
     selected: true
     group_pick: true
@@ -135,6 +138,7 @@ papers:
       landing: "https://iclr.cc/virtual/2026/poster/10011733"
       arxiv: "https://arxiv.org/abs/2603.23874"
       code: "https://github.com/zqyq/EnvSocial-Diff"
+      project: "https://vcc.tech/research/2026/CrowdSim"
     thumb: /assets/img/papers/envsocial-diff-iclr26.jpg
     selected: true
     group_pick: true
@@ -513,6 +517,7 @@ papers:
       pdf: "https://openaccess.thecvf.com/content/CVPR2021/papers/Zhang_Cross-View_Cross-Scene_Multi-View_Crowd_Counting_CVPR_2021_paper.pdf"
       project: "http://visal.cs.cityu.edu.hk/research/cvcs/"
       dataset: "http://visal.cs.cityu.edu.hk/research/cvcs_dataset/"
+      code: "https://github.com/zqyq/Cross-view-cross-scene-multi-view-counting-CVPR2021"
     thumb: /assets/img/papers/cvcs-cvpr21.jpg
     resource:
       name: "CVCS dataset"
